@@ -24,7 +24,7 @@ The "Vehicle License Plate Recognition" project is an exciting opportunity to ex
 
 ## Block Diagram
 
-![Block Diagram]()
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-akka2103/blob/main/images/block_diagram.png)
 
 ## Target Build System
 
