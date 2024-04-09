@@ -72,4 +72,4 @@ N/A
 
 ## Schedule Page
 
-Project Schedule [Link]()
+Project Schedule [Link](https://github.com/users/akka2103/projects/1/views/1)
