@@ -67,8 +67,7 @@ N/A
 ## Source Code Organization
  
 - Buildroot: https://github.com/cu-ecen-aeld/final-project-akka2103
-- X:
-- Y:
+- Application: (TBD, will reside in new repository)
 
 ## Schedule Page
 
