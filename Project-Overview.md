@@ -47,7 +47,7 @@ Buildroot
 
 ## Previously Discussed Content
  
-- Buildout
+- Buildroot
 - aesdSocket
 - Character Driver – Coursera Week 7, 8
 
