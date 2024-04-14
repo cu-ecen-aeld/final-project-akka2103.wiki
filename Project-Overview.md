@@ -67,7 +67,7 @@ N/A
 ## Source Code Organization
  
 - Buildroot: https://github.com/cu-ecen-aeld/final-project-akka2103
-- Application: (TBD, will reside in new repository)
+- Application: https://github.com/akka2103/License-Plate-Recognition
 
 ## Schedule Page
 
