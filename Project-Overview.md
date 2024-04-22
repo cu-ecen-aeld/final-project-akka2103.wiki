@@ -66,7 +66,7 @@ N/A
 
 ## Source Code Organization
  
-- Buildroot: https://github.com/cu-ecen-aeld/final-project-akka2103
+- Buildroot: https: https://github.com/akka2103/buildroot 
 - Application: https://github.com/akka2103/License-Plate-Recognition
 
 ## Schedule Page
