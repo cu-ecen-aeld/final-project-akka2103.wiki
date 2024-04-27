@@ -1,8 +1,8 @@
 # Overview
 
-The "Vehicle License Plate Recognition" project employs two Raspberry Pi devices, with one serving as a server connected to a camera and the other as a client. The server captures vehicle license plate images using camera drivers that adhere to the Video for Linux 2 (V4L2) standards. These images are then processed using OpenCV, an open-source computer vision library, to extract the license plate licenses. The recognition process involves preprocessing the image, localizing the license plate region, segmenting characters, and applying Optical Character Recognition (OCR) techniques to convert the characters into readable text.
+The "Vehicle License Plate Recognition" project employs Raspberry Pi device and host PC, with Rpi serving as a server connected to a camera and the host PC as a client. The server captures vehicle license plate images using camera drivers that adhere to the Video for Linux 2 (V4L2) standards. These images are then sent over the socket and processed using OpenCV at client, an open-source computer vision library, to extract the license plate licenses. The recognition process involves preprocessing the image, localizing the license plate region, segmenting characters, and applying Optical Character Recognition (OCR) techniques to convert the characters into readable text.
 
-Once the license plate license is extracted, it is combined with the current date and time to form a comprehensive record. This record is transmitted from the server to the client via TCP/IP communication using socket programming. The client, equipped with storage capabilities, receives the license plate data and stores it in a CSV file, where each row represents a single license plate record with columns for the license, date, and time. The client can also send commands to the server to control the recognition process, such as specifying the license of license plates to capture and process. This system finds applications in various domains, including parking management, toll collection, traffic monitoring, and law enforcement, automating the process of capturing and storing vehicle license plate information efficiently and accurately.
+Once the image is extracted at server, it is transmitted from the server to the client via TCP/IP communication using socket programming. The client, equipped with storage capabilities, receives the image and performs processing and then appends the plate number to a file. This system finds applications in various domains, including parking management, toll collection, traffic monitoring, and law enforcement, automating the process of capturing and storing vehicle license plate information efficiently and accurately.
 
 
 ## Motivation
@@ -17,9 +17,7 @@ The "Vehicle License Plate Recognition" project is an exciting opportunity to ex
 
 3.  Data Communication via Sockets: Socket-based communication applications for the server and client Raspberry Pi devices, establishing a TCP/IP channel for efficient transmission of license plate information.
 
-4.  Structured Data Storage in CSV Format: Empower the client Raspberry Pi to systematically store acquired license plate data, coupled with timestamp information, in a well-organized CSV file structure for convenient access and further analysis.
-
-5.  Interactive Command and Control Interface: Develop an command-control interface that allows the client to manage the server's license plate capture and processing operations, such as specifying the desired license of license plates to handle or initiating and halting the recognition process.
+4.  Structured Data Storage in CSV Format: Empower the client Raspberry Pi to systematically store acquired license plate data in a well-organized file structure for convenient access and further analysis.
 
 
 ## Block Diagram
@@ -33,7 +31,7 @@ Buildroot
 ## Hardware Platform
 
 *Components List:*  
-- Raspberry Pi 4 boards ([raspberry](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) ) – (server/client)
+- Raspberry Pi 3 ([raspberry](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) ) – (server/client)
 - Camera ([C270 HD Webcam](https://www.logitech.com/en-us/products/webcams/c270-hd-webcam.960-000694.html))
 
 
@@ -56,10 +54,10 @@ Buildroot
 
 - Linux Buildroot Image for Raspberry Pi
 - V4L2 Camera Driver
-- OpenCV
+- OpenCV / OCR
 
 ## Stretched Goal
-- Will try to write back the logs on to SD Card.
+- Will try to use Rpi on the client side to if time permits. 
 
 ## Shared Material
 N/A
