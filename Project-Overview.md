@@ -19,7 +19,7 @@ The "Vehicle License Plate Recognition" project is an exciting opportunity to ex
 
 4. An algorithm to recognize the license plate from the given image, extract the contours and pass it to tesseract (OCR) to detect the characters in the license plate.  
 
-5.  Structured Data Storage in CSV Format: Empower the client Raspberry Pi to systematically store acquired license plate data in a well-organized file structure for convenient access and further analysis.
+5. Data Storage in File: Empower the client Raspberry Pi to systematically store acquired license plate data in a well-organized file structure for convenient access and further analysis.
 
 
 ## Block Diagram
