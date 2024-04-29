@@ -75,3 +75,6 @@ Project Schedule [Link](https://github.com/users/akka2103/projects/1/views/1)
 
 ## Student Demo Video
 Todo
+
+## References 
+V4l2 Camera Driver starter code from Prof. Sam Stewart - https://sites.google.com/colorado.edu/ecen5623-summer 
