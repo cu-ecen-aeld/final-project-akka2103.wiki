@@ -17,8 +17,14 @@ The video demonstrates:
 
 ## Challenges
 
-Todo
+1. I faced a challenge in verifying the completeness of received data from the server. Initially, I dumped frames without ensuring complete data reception, resulting in partial frames being displayed. To address this issue, I sought guidance from Dan, who advised me to verify the consistency of image resolutions between the client and server and to examine the number of bytes sent and received. Upon debugging, I discovered that the image resolutions were indeed inconsistent. Additionally, I made adjustments to the way I receive bytes over the socket to ensure the complete reception of data before processing the frames further.
+
+2. While working on the image processing component, I encountered difficulties in accurately appending the license plate characters to a file. As a beginner in OpenCV and Tesseract, I struggled to develop a highly precise algorithm. Although the license plate detection worked flawlessly, the character recognition aspect required improvement. The system occasionally appended random characters, such as spaces and semicolons, to the file. To tackle this problem, I employed regular expressions to filter and impose conditions on the recognized characters, thereby enhancing the accuracy of the appended license plate information.
+
+3. One of the challenges I faced was the inefficiency caused by performing image processing on every captured frame. For instance, if the same vehicle appeared in multiple consecutive frames, the system would process each of those frames independently. This redundant processing led to unnecessary computational overhead. To enhance the system's efficiency and make it more suitable for real-time applications, a future improvement would be to optimize the image processing pipeline.
 
 ## Lessons Learned
+
+
 
 Todo
