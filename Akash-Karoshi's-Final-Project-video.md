@@ -25,6 +25,14 @@ The video demonstrates:
 
 ## Lessons Learned
 
+In this project, I acquired a diverse set of valuable skills:
 
+- Buildroot customization: Learned to create custom Buildroot images specifically tailored for the Raspberry Pi, enabling efficient deployment of the operating system and necessary packages.
 
-Todo
+- Camera integration: Gained experience in connecting the camera to the Raspberry Pi and developing V4L2 (Video4Linux2) code to facilitate seamless interaction between the camera and the Raspi.
+
+- Socket programming on embedded devices: Delved into the intricacies of socket programming on hardware, particularly focusing on the Raspberry Pi, to enable efficient data transfer between devices.
+
+- Image processing with OpenCV: Acquired proficiency in utilizing the OpenCV library for advanced image processing tasks, such as image resizing, license plate detection, enabling robust visual analysis.
+
+- Optical Character Recognition (OCR) with Tesseract: Gained hands-on experience in integrating the Tesseract OCR engine to extract text from images, specifically applied to license plate character recognition, enhancing the system's data extraction capabilities.
