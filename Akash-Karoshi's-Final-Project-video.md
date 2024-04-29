@@ -10,9 +10,13 @@ Demo video link : [Todo]()
 The video demonstrates:
 
 Project Overview
+
 Project Block Diagram
+
 Project Contribution
+
 Hardware Setup
+
 Testing and Demonstration
 
 ## Challenges
