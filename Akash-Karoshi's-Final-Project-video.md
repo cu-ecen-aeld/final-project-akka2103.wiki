@@ -5,7 +5,7 @@ This page provides an overview of Akash's contribution to the AESD Final Project
 
 ## Video outline
 
-Demo video link : [Link](https://o365coloradoedu-my.sharepoint.com/:v:/r/personal/akka2103_colorado_edu/Documents/[aesd_final_video](https://o365coloradoedu-my.sharepoint.com/:v:/r/personal/akka2103_colorado_edu/Documents/aesd_final_video.mp4?csf=1&web=1&e=k9WOfK).mp4?csf=1&web=1&e=k9WOfK)
+Demo video link : [Link]( https://o365coloradoedu-my.sharepoint.com/personal/akka2103_colorado_edu/_layouts/15/stream.aspx?id=%2Fpersonal%2Fakka2103%5Fcolorado%5Fedu%2FDocuments%2Faesd%5Ffinal%5Fvideo%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Eecaf3855%2Dc54a%2D4fbf%2Dae8a%2D0f379d4a779f )
 
 The video demonstrates:
 
